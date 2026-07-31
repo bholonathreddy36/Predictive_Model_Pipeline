@@ -110,7 +110,7 @@ Predictive_Model_Pipeline/
 ### 1. Backend Setup (FastAPI)
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/Predictive_Model_Pipeline.git
+git clone https://github.com/bholonathreddy36/Predictive_Model_Pipeline.git
 cd Predictive_Model_Pipeline
 
 # Install Python dependencies
